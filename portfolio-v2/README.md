@@ -1,29 +1,8 @@
-# Shereen Moussa — Portfolio
+# Portfolio
 
 Static portfolio site. One HTML file + images folder. No build step, no dependencies except Google Fonts (loads from Google's CDN forever, free).
 
 ## Deploy in 5 minutes
-
-**Option 1 — GitHub Pages (free, forever)**
-1. Create a GitHub account if you don't have one
-2. Create a new repo named `yourusername.github.io` (replace `yourusername`)
-3. Upload every file and folder from this folder (keep the structure)
-4. Go to Settings → Pages → Source: main branch
-5. Your site lives at `https://yourusername.github.io`
-
-**Option 2 — Netlify (easiest, free)**
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop)
-2. Drag this entire folder onto the page
-3. Instant URL like `https://brave-curie-abc123.netlify.app`
-4. (Optional) connect a custom domain in Site Settings
-
-**Option 3 — Vercel or Cloudflare Pages**
-Same idea — drag the folder, get a URL.
-
-## Custom domain (e.g. shereenmoussa.com)
-
-- Buy the domain at Namecheap, Porkbun, or Google Domains (~$12/year)
-- Point its DNS at your host (GitHub / Netlify both have one-click guides)
 
 ## Structure
 
